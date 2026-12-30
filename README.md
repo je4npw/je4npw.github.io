@@ -1,24 +1,34 @@
-# Portfólio JE4NPW 🚀
+# Jean Patrick Wilhvock (`je4npw`) — Portfólio Pessoal
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/5dfd2193-d685-43e2-b9aa-1541b64e758b/deploy-status)](https://app.netlify.com/sites/je4npw/deploys)
 
-Bem-vindo ao meu portfólio pessoal! Este projeto foi desenvolvido para apresentar meus projetos, habilidades e experiências profissionais como desenvolvedor. Aqui você pode navegar pelos meus trabalhos e conhecer um pouco mais sobre mim.
+Site pessoal e portfólio técnico publicado em [je4npw.netlify.app](https://je4npw.netlify.app), apresentando minha atuação como **Cientista da Computação, fundador/arquiteto do SaaS GITER RT e consultor de TI & Gestão** em Joinville/SC.
 
-## 🌟 Sobre o Projeto
+## Stack
 
-Este é o meu portfólio pessoal construído com **Next.js** e estilizado utilizando **Tailwind CSS**. O objetivo deste site é fornecer uma plataforma simples e intuitiva para compartilhar meus projetos, publicações e formas de contato.
+- **Next.js 16** (App Router com `output: "export"` para deploy estático)
+- **React 19** + **TypeScript 5.9**
+- **Tailwind CSS v4** (dual-theme com dark mode padrão e tipografia `Inter` + `JetBrains Mono`)
+- **Lucide React** para ícones leves
+- **Netlify** (`netlify.toml` configurado para publicar `./out` com redirecionamentos 301 e cabeçalhos de segurança)
 
-## 🚀 Tecnologias Utilizadas
+## Desenvolvimento Local
 
-- **Next.js** - Framework React para construção de aplicações web com renderização no lado do servidor.
-- **React.js** - Biblioteca JavaScript para construção de interfaces de usuário.
-- **Tailwind CSS** - Framework de CSS utilitário para estilização rápida e eficiente.
-- **Framer Motion** - Biblioteca para animações fluidas em React.
-- **MDX** - Suporte para Markdown e JSX misturados, para um conteúdo mais dinâmico.
-- **GitHub Pages** - Para a hospedagem estática do portfólio.
+```bash
+npm install
+npm run dev
+```
 
-## ⚙️ Funcionalidades
+## Build Estático e Validação
 
-- Listagem de projetos com detalhes e links para repositórios.
-- Blog com artigos e tutoriais sobre tecnologia.
-- Animações suaves com **Framer Motion** para melhorar a experiência do usuário.
-- Design responsivo, acessível tanto em dispositivos móveis quanto desktop.
+```bash
+npm run typecheck
+npm run lint
+npm run build
+```
+
+O build estático é gerado em `./out`.
+
+## Manutenção de Conteúdo
+
+Todo o conteúdo editorial (projetos, estudos de caso, stack, trajetória e canais de contato) está centralizado em `src/data/portfolio.ts`.

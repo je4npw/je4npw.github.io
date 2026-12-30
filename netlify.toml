@@ -1,0 +1,49 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[redirects]]
+  from = "/sobre"
+  to = "/#sobre"
+  status = 301
+
+[[redirects]]
+  from = "/servicos"
+  to = "/#contato"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/#projetos"
+  status = 301
+
+[[redirects]]
+  from = "/artigos"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/speaking"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/"
+  status = 301
